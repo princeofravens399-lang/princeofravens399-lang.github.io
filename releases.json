@@ -1,27 +1,11 @@
 {
-  "generated_at": "2026-12-15T13:33:59",
+  "generated_at": "2026-12-15T20:32:26",
   "regions": {
     "global": {
       "display": "Global",
       "anchor": "Annie",
       "url": "https://youtu.be/xe1T9AIxof0",
       "date": "2026-11-24",
-      "edition": "late",
-      "status": "PUBLIC"
-    },
-    "sa": {
-      "display": "South Africa",
-      "anchor": "Annie",
-      "url": "https://youtu.be/lCCkg1cEVao",
-      "date": "2026-12-13",
-      "edition": "morning",
-      "status": "PUBLIC"
-    },
-    "in": {
-      "display": "India",
-      "anchor": "Annie",
-      "url": "https://youtu.be/LBHamhPY6rY",
-      "date": "2026-11-26",
       "edition": "late",
       "status": "PUBLIC"
     },
@@ -37,14 +21,6 @@
       "display": "Nigeria",
       "anchor": "Annie",
       "url": "https://youtu.be/iHKcdUTL9fI",
-      "date": "2026-12-15",
-      "edition": "afternoon",
-      "status": "PUBLIC"
-    },
-    "ke": {
-      "display": "Kenya",
-      "anchor": "Annie",
-      "url": "https://youtu.be/7fV9jluqBsY",
       "date": "2026-12-15",
       "edition": "afternoon",
       "status": "PUBLIC"
@@ -68,16 +44,8 @@
     "ca": {
       "display": "Canada",
       "anchor": "Annie",
-      "url": "https://youtu.be/C6xp-ylSxpg",
-      "date": "2026-12-14",
-      "edition": "late",
-      "status": "PUBLIC"
-    },
-    "cn": {
-      "display": "China",
-      "anchor": "Annie",
-      "url": "https://youtu.be/pEbZskeco5g",
-      "date": "2026-12-14",
+      "url": "https://youtu.be/7JCy1v3IfwA",
+      "date": "2026-12-15",
       "edition": "late",
       "status": "PUBLIC"
     },
