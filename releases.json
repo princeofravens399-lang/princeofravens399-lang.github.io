@@ -1,51 +1,59 @@
 {
-  "generated_at": "2026-12-15T20:32:26",
+  "generated_at": "2026-12-16T20:30:12",
   "regions": {
     "global": {
       "display": "Global",
       "anchor": "Annie",
-      "url": "https://youtu.be/xe1T9AIxof0",
-      "date": "2026-11-24",
+      "url": "https://youtu.be/BR9tIilNwlc",
+      "date": "2026-12-16",
+      "edition": "late",
+      "status": "PUBLIC"
+    },
+    "in": {
+      "display": "India",
+      "anchor": "Annie",
+      "url": "https://youtu.be/uxKwLdAafGc",
+      "date": "2026-12-16",
       "edition": "late",
       "status": "PUBLIC"
     },
     "us": {
       "display": "United States",
       "anchor": "Annie",
-      "url": "https://youtu.be/AEzx6oX9ijQ",
-      "date": "2026-12-14",
+      "url": "https://youtu.be/SGfOMlx6a6U",
+      "date": "2026-12-16",
       "edition": "late",
       "status": "PUBLIC"
     },
     "ng": {
       "display": "Nigeria",
       "anchor": "Annie",
-      "url": "https://youtu.be/iHKcdUTL9fI",
-      "date": "2026-12-15",
-      "edition": "afternoon",
+      "url": "https://youtu.be/GkSv7fjhIlo",
+      "date": "2026-12-16",
+      "edition": "late",
       "status": "PUBLIC"
     },
     "br": {
       "display": "Brazil",
       "anchor": "Annie",
-      "url": "https://youtu.be/9jxuCyHUoQM",
-      "date": "2026-12-14",
+      "url": "https://youtu.be/fjUJeItDFbA",
+      "date": "2026-12-16",
       "edition": "late",
       "status": "PUBLIC"
     },
     "gh": {
       "display": "Ghana",
       "anchor": "Annie",
-      "url": "https://youtu.be/Tju4Jja_yvY",
-      "date": "2026-12-15",
-      "edition": "afternoon",
+      "url": "https://youtu.be/jfJGrSpiM4A",
+      "date": "2026-12-16",
+      "edition": "late",
       "status": "PUBLIC"
     },
     "ca": {
       "display": "Canada",
       "anchor": "Annie",
-      "url": "https://youtu.be/7JCy1v3IfwA",
-      "date": "2026-12-15",
+      "url": "https://youtu.be/jZ7R8z6wjMQ",
+      "date": "2026-12-16",
       "edition": "late",
       "status": "PUBLIC"
     },
