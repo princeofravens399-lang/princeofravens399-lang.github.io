@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:30:12",
+  "generated_at": "2026-12-18T02:27:32",
   "regions": {
     "global": {
       "display": "Global",
@@ -7,6 +7,14 @@
       "url": "https://youtu.be/BR9tIilNwlc",
       "date": "2026-12-16",
       "edition": "late",
+      "status": "PUBLIC"
+    },
+    "cs": {
+      "display": "South Africa Cyber Security",
+      "anchor": "Annie",
+      "url": "https://youtu.be/EjeLWkPhMZw",
+      "date": "2026-12-18",
+      "edition": "morning",
       "status": "PUBLIC"
     },
     "in": {
