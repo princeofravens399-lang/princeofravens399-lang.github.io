@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-18T20:33:44",
+  "generated_at": "2026-12-20T21:34:53",
   "regions": {
     "global": {
       "display": "Global",
       "anchor": "Annie",
-      "url": "https://youtu.be/VS9WuOCy8YE",
-      "date": "2026-12-18",
+      "url": "https://youtu.be/SVuvKzk9Sh0",
+      "date": "2026-12-20",
       "edition": "late",
       "status": "PUBLIC"
     },
     "cs": {
-      "display": "South Africa Cyber Security",
+      "display": "Cyber Security",
       "anchor": "Annie",
-      "url": "https://youtu.be/EjeLWkPhMZw",
-      "date": "2026-12-18",
-      "edition": "morning",
+      "url": "https://youtu.be/_rQPLL-wq_o",
+      "date": "2026-12-20",
+      "edition": "late",
       "status": "PUBLIC"
     },
     "sa": {
@@ -36,56 +36,64 @@
     "us": {
       "display": "United States",
       "anchor": "Annie",
-      "url": "https://youtu.be/IteiguHFGlM",
-      "date": "2026-12-18",
+      "url": "https://youtu.be/WNKpkMGfFLI",
+      "date": "2026-12-20",
       "edition": "late",
       "status": "PUBLIC"
     },
     "ng": {
       "display": "Nigeria",
       "anchor": "Annie",
-      "url": "https://youtu.be/W2DnI1Mq9e4",
-      "date": "2026-12-18",
+      "url": "https://youtu.be/oVVkwwG5RG8",
+      "date": "2026-12-20",
+      "edition": "late",
+      "status": "PUBLIC"
+    },
+    "ke": {
+      "display": "Kenya",
+      "anchor": "Annie",
+      "url": "https://youtu.be/KjkYqlx00X8",
+      "date": "2026-12-20",
       "edition": "late",
       "status": "PUBLIC"
     },
     "br": {
       "display": "Brazil",
       "anchor": "Annie",
-      "url": "https://youtu.be/fjUJeItDFbA",
-      "date": "2026-12-16",
+      "url": "https://youtu.be/yZglU6w6YRc",
+      "date": "2026-12-20",
       "edition": "late",
       "status": "PUBLIC"
     },
     "gh": {
       "display": "Ghana",
       "anchor": "Annie",
-      "url": "https://youtu.be/4_p6bth5B90",
-      "date": "2026-12-18",
+      "url": "https://youtu.be/F8yMSBrZNKw",
+      "date": "2026-12-20",
       "edition": "late",
       "status": "PUBLIC"
     },
     "ca": {
       "display": "Canada",
       "anchor": "Annie",
-      "url": "https://youtu.be/JPNqDwDkmjA",
-      "date": "2026-12-18",
+      "url": "https://youtu.be/ALDU0C9HLbg",
+      "date": "2026-12-20",
       "edition": "late",
       "status": "PUBLIC"
     },
     "cn": {
       "display": "China",
       "anchor": "Annie",
-      "url": "https://youtu.be/CnycSejEZlA",
-      "date": "2026-12-18",
+      "url": "https://youtu.be/9C-AhRehoGk",
+      "date": "2026-12-20",
       "edition": "late",
       "status": "PUBLIC"
     },
     "es": {
       "display": "Spain",
       "anchor": "Annie",
-      "url": "https://youtu.be/Umi3AQHlED8",
-      "date": "2026-12-18",
+      "url": "https://youtu.be/zL6IzdSQ9Zc",
+      "date": "2026-12-20",
       "edition": "late",
       "status": "PUBLIC"
     }
